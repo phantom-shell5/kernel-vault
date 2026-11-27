@@ -1,0 +1,2 @@
+-- kernel-vault — minimal Lua helper module
+-- Author: @phantom-shell5
